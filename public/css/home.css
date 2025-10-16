@@ -1,0 +1,148 @@
+:root {
+    --bg: #0b0f14;
+    --fg: #e7eef7;
+    --muted: #98a4b3;
+    --card: #121821;
+    --border: #1b2430;
+    --primary: #4fc3f7;
+    --danger: #ef5350;
+    --focus: #ffd54f
+}
+
+* {
+    box-sizing: border-box
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.5 system-ui, Segoe UI, Roboto, Arial
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 16px
+}
+
+.sub {
+    color: var(--muted)
+}
+
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin: 12px 0;
+    flex-wrap: wrap
+}
+
+.group {
+    display: flex;
+    gap: 8px;
+    align-items: center
+}
+
+input,
+select {
+    background: var(--card);
+    color: var(--fg);
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    border-radius: 8px;
+    outline: none
+}
+
+input:focus,
+select:focus {
+    border-color: var(--focus);
+    box-shadow: 0 0 0 2px color-mix(in oklab, var(--focus) 30%, transparent)
+}
+
+button {
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--fg);
+    padding: 8px 12px;
+    border-radius: 10px;
+    cursor: pointer
+}
+
+button:hover {
+    background: #151d28
+}
+
+button:disabled {
+    opacity: .6;
+    cursor: not-allowed
+}
+
+button.primary {
+    border-color: color-mix(in oklab, var(--primary)60%, var(--border));
+    background: #0f2331
+}
+
+button.primary:hover {
+    background: #113142
+}
+
+button.danger {
+    border-color: color-mix(in oklab, var(--danger)40%, var(--border));
+    background: #2a1515
+}
+
+button.danger:hover {
+    background: #351919
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden
+}
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse
+}
+
+th,
+td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left
+}
+
+th {
+    background: #0f141c;
+    position: sticky;
+    top: 0;
+    z-index: 1
+}
+
+.footer-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px
+}
+
+.muted {
+    color: var(--muted)
+}
+
+dialog {
+    border: 0;
+    border-radius: 12px;
+    background: var(
